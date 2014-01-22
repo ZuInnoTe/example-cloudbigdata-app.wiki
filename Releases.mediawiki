@@ -39,7 +39,7 @@ Currently we are trying to bootstrap all activities for this project. This means
 *** Continuous Integration: ?
 *** Continuous Delivery: ?
 *** Operations:?
-* Release 3 (tbd)
+* Release 4 (tbd)
 ** Design: Architecture Release 4
 ** Development: Continue Implementation
 *** Technologies
