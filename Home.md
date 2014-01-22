@@ -11,3 +11,9 @@ The project will cover the whole lifecycle of a big data cloud application:
 * [[Operations]]
 
 These phases are merely illustrative and true cloud applications will face all of them nearly at once in a repeatable manner.
+
+These phases are merely illustrative and true cloud applications will face all of them nearly at once in a repeatable manner.
+
+Before you will have to have a [[Model of your Enterprise]] (also known as Enterprise Architecture)
+
+We will provide several [[releases]]. Current release is 0.
