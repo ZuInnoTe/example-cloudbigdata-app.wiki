@@ -1,0 +1,18 @@
+We will demonstrate in this project an exemplary application which can be deployed on a cloud platform and is suitable for big data use cases with a web front end. Our focus will be leveraging new technologies.
+
+Over different releases, we plan to provide a demonstration involving the following technologies:
+* Software container: Docker
+* Distributed big data infrastructure: Hadoop and Hbase
+* State of the art analytics application: R
+* Search: Solr
+* Enterprise application technology: Spring, Java Persistency API, Messaging Bus (RabbitMQ)
+* Security: Authentication and Authorization with Spring-Security, OpenID, LDAP
+* Web technologies: Spring MVC, Thymeleaf, jTable, Websockets, WebRTC
+
+Our demonstration will provide source code and documentation covering the whole application lifecycle:
+* Requirements
+* Design
+* Development
+* Test
+* Continuous Delivery
+* Operations
