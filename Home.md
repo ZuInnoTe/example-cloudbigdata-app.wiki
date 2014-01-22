@@ -10,4 +10,4 @@ The project will cover the whole lifecycle of a big data cloud application:
 * [[Continuous Delivery]]
 * [[Operations]]
 
-These phases are merely illustrative and true cloud applications will face all of them nearly at once in a repeatable manner.Welcome to the example-cloudbigdata-app wiki!
+These phases are merely illustrative and true cloud applications will face all of them nearly at once in a repeatable manner.
