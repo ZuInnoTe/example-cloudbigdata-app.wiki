@@ -1,0 +1,51 @@
+Currently we are trying to bootstrap all activities for this project. This means we are in release 0. Releases will be planned in an iterative manner.
+
+* Release 1 (Q1/2014)
+** Design: Initial Architecture
+** Development: Initial Implementation
+*** Demonstrated Technologies
+**** Framework: Spring4, Spring-Boot
+**** Security: Spring Security, LDAP (Authentication+Authorization), LDAP+OpenID (Authentication), Cross-Site Scripting Protection
+**** GUI: Spring Web MVC with Websockets
+***** Java-Skript Frameworks: stomp.js, sock.js, jquery, jqueryui, jtable
+**** Messaging: Spring-Messaging, Stomp
+**** Persistence: JPA (Spring-JPA), any JDBC-compatible database (e.g. in-memory, MySQL or Apache HBase)
+** Test: Spring-Boot
+*** GUI-Tests: Basic Tests with Selenium
+*** Performance: Basic Tests with Apache jMeter
+** Deployment: Initial build scripts
+** Continuous Integration: -
+** Continuous Delivery: -
+** Operations: Initial load-balancing, LDAP- Server (Apache DS)
+* Release 2 (tbd)
+** Design: Architecture Release 2
+** Development: Continue Implementation
+*** Technologies
+**** Execute Apache Hadoop Job in Background
+**** Integrate Search: Apache Solr
+*** Test:?
+*** Deployment: Continue build scripts
+*** Continuous Integration: ?
+*** Continuous Delivery: ?
+*** Operations:?
+* Release 3 (tbd)
+** Design: Architecture Release 3
+** Development: Continue Implementation
+*** Technologies
+**** R Analytics on Hadoop: Demonstrate Preference-Learning
+**** WebRTC for real-time voice/video communication
+*** Test:?
+*** Deployment: Continue build scripts
+*** Continuous Integration: ?
+*** Continuous Delivery: ?
+*** Operations:?
+* Release 3 (tbd)
+** Design: Architecture Release 4
+** Development: Continue Implementation
+*** Technologies
+**** Apache Hadoop: Image analytics
+*** Test:?
+*** Deployment: Continue build scripts
+*** Continuous Integration: ?
+*** Continuous Delivery: Docker?
+*** Operations:?
