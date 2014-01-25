@@ -18,4 +18,4 @@ Before you will have to have a [[Model of your Enterprise]] (also known as Enter
 
 We will provide several [[releases]]. Current release is 0.
 
-The [[demonstrration]] page gives you a small demonstration what you can expect from current development.
+The [[demonstration]] page gives you a small demonstration what you can expect from current development.
