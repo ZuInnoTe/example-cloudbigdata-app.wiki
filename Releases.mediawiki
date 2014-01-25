@@ -48,4 +48,4 @@ Currently we are trying to bootstrap all activities for this project. This means
 *** Deployment: Continue build scripts
 *** Continuous Integration: ?
 *** Continuous Delivery: Docker?
-*** Operations:?
+*** Operations: API Management, ?
