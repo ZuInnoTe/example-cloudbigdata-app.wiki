@@ -1,5 +1,5 @@
 # Development requirements
-The overall development requires a recent computer or a virtual machine in a cloud environment. Recommended for development are at least 4 cores and at least 4 GB of memory. If you plan to develop real Big Data applications you need more memory and eventually more computer or virtual machines. The operating system should be Linux with a JDK (at least version 7) and a recent version of Gradle. 
+The overall development requires a recent computer or a virtual machine in a cloud environment. Recommended for development are at least 4 cores and at least 4 GB of memory. If you plan to develop real Big Data applications you need more memory and eventually more computer or virtual machines. The operating system should be Linux with a JDK (at least version 7) and a recent version of [Gradle](http://www.gradle.org/docs/current/userguide/userguide_single.html). 
 # Get the sources and build
 You can checkout the sources from Github using the following command:
 
