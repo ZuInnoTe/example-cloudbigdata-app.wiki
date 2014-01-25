@@ -19,7 +19,7 @@ You will see some login instructions.
 
 # Tutorials
 Find here some tutorials about extending the application
-* [[Adding a new web page to the application
+* [[Adding a new web page to the application]]
 * [[Adding static content]] (images, javascript, css)
 * [[Authentication and Authorization of users]]
 * [[Adding a new database object and integrate it into the web application]]
