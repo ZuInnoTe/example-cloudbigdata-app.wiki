@@ -18,7 +18,7 @@ You can then open your browser with the following address: http://localhost:8080
 You will see some login instructions.
 
 # Tutorials
-Find here some tutorials about extending the application]]
+Find here some tutorials about extending the application
 * [[Adding a new web page to the application
 * [[Adding static content]] (images, javascript, css)
 * [[Authentication and Authorization of users]]
