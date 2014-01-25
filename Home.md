@@ -17,3 +17,5 @@ These phases are merely illustrative and true cloud applications will face all o
 Before you will have to have a [[Model of your Enterprise]] (also known as Enterprise Architecture)
 
 We will provide several [[releases]]. Current release is 0.
+
+The [[demonstrator]] page gives you a small demonstration what you can expect from current development.
