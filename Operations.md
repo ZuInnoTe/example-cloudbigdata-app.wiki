@@ -9,7 +9,7 @@ The deployment architecture describes how the example application is operated in
 Our deployment architecture for release 1 will extend the existing architecture by the following components:
 * A load-balancer (HAProxy) for the web interface of the application.
 * A LDAP-Server (ApacheDS) with real users. There will be two instances for reliability reasons that are load-balanced using Pen.
-* A database connected via JDBC.
+* A database for our application connected via [JDBC](http://en.wikipedia.org/wiki/Java_Database_Connectivity).
 
 In future releases, we will describe how we can add and remove dynamically virtual machine instances to deal with unexpected traffic and save cost.
 
