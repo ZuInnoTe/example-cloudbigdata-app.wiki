@@ -6,10 +6,11 @@ Over different releases, we plan to provide a demonstration involving the follow
 * State of the art analytics application: R
 * Search: Solr
 * Enterprise application technology: Spring, Java Persistency API, Messaging Bus (RabbitMQ)
-* Security: Authentication and Authorization with Spring-Security, OpenID, LDAP
+* Security: Authentication and Authorization with Spring-Security, OpenID, LDAP user directory with ApacheDS
 * Web technologies: Spring MVC, Thymeleaf, jTable, Websockets, WebRTC
+* Operations: Load-Balancing with HAProxy for web applications and Pen for LDAP
 
-Our demonstration will provide source code and documentation covering the whole application lifecycle:
+Our11 demonstration will provide source code and documentation covering the whole application lifecycle:
 * Requirements
 * Design
 * Development
