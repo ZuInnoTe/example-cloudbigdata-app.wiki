@@ -4,7 +4,7 @@ Over different releases, we plan to provide a demonstration involving the follow
 * Software container: Docker
 * Distributed big data infrastructure: Hadoop and Hbase
 * State of the art analytics application: R
-* Search: Solr
+* Search: SolrCloud
 * Enterprise application technology: Spring, Java Persistency API, Messaging Bus (RabbitMQ)
 * Security: Authentication and Authorization with Spring-Security, OpenID, LDAP user directory with ApacheDS
 * Web technologies: Spring MVC, Thymeleaf, jTable, Websockets, WebRTC
