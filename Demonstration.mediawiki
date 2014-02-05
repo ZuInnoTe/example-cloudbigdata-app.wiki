@@ -33,7 +33,7 @@ You can connect to the application via WebSocket. Afterwards you will be able to
 
 The next screenshot shows the second demonstration.
 
-[[https://github.com/ZuInnoTe/example-cloudbigdata-app/blob/master/doc/img/demonstration/release0/examplecloudbigdata_masterdata.png]]
+[[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/demonstration/release0/examplecloudbigdata_masterdata.png]]
 
 You see a table with master data customer objects. You can add/remove/modify them and they are stored in the in-memory database. The next screenshot shows the dialog for adding a new customer.
 
