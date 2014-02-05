@@ -1,0 +1,7 @@
+We present here a demonstration of the application [[releases|release]] 0.
+
+The GUI is functional, but the goal was not to provide an enhanced user experience. However, thanks to the templating engine and the possibility to use CSS,HTML5, JavaScript without any hassle, you can easily adapt it for your application.
+
+We started the application according the [[Development|development]] instructions. This will start the application in development/test mode using spring boot. It features an internal Tomcat server, LDAP server loaded with some [https://github.com/ZuInnoTe/example-cloudbigdata-app/blob/master/src/main/resources/example.ldif|example entries]] and an internal in-memory database for storing master data objects. We preloaded the database with 5 master data customer objects. You can add/remove/edit them via the GUI, but after the server is shutdown any changes are lost. Of course, during [[Operations|operations]] you can add a real database and persist them without any problems. 
+
+You should see in the terminal the following messages.
