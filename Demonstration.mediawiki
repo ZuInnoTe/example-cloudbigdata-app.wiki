@@ -12,7 +12,10 @@ Afterwards you should point your browser to http://localhost:8080/cloudbigdata
 The following login page will appear.
 
 [[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/demonstration/release0/examplecloudbigdata_login.png]]
-You can authenticate using any of the user defined in the example LDAP file or you can authenticate using any OpenID provider. At the moment, the focus of the application is not yet authorization so they can see everything once successfully authenticated.
+You can authenticate using any of the user defined in the example LDAP file or you can authenticate using any OpenID provider (see next screenshot for an example with Google OpenID). At the moment, the focus of the application is not yet authorization so they can see everything once successfully authenticated.
+
+[[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/demonstration/release0/examplecloudbigdata_openidauth.png]]
+
 
 Upon successful authentication, they will see the following main page.
 [[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/demonstration/release0/examplecloudbigdata_main.png]]
@@ -23,7 +26,19 @@ You have at the moment the following demonstrations:
 * JPA Demo: This is a simple [http://en.wikipedia.org/wiki/Java_Persistence_API|JPA] (a Java API for storing master data objects, such as customers, into any database) demonstration. It features [http://www.jtable.org/|jTable] (a Javascript GUI for data) for displaying the data in the table or modifying it. Of course, we use [http://en.wikipedia.org/wiki/Pagination#Pagination_in_Web_content_.28HTML.2C_ASP.2C_PHP.2C_and_others.29|pagination]] so that not everything in the database needs to be transferred at once and network as well as database load is reduced.
 
 The following screenshot shows the first demonstration.
-[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/demonstration/release0/examplecloudbigdata_ws1.png]
+[[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/demonstration/release0/examplecloudbigdata_ws1.png]]
 You can connect to the application via WebSocket. Afterwards you will be able to send a message. An echo of the message from the server is shown after approximately three seconds (see next screenshot).
 
-[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/demonstration/release0/examplecloudbigdata_ws2.png] 
+[[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/demonstration/release0/examplecloudbigdata_ws2.png]]
+
+The next screenshot shows the second demonstration.
+
+[[https://github.com/ZuInnoTe/example-cloudbigdata-app/blob/master/doc/img/demonstration/release0/examplecloudbigdata_masterdata.png]]
+
+You see a table with master data customer objects. You can add/remove/modify them and they are stored in the in-memory database. The next screenshot shows the dialog for adding a new customer.
+
+[[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/demonstration/release0/examplecloudbigdata_masterdata2.png]]
+
+Of course, you can logout after you played around with the application. Once logged out, you won't be able to see any demonstration until you login again. 
+
+Additionally, the application supports the build-in spring-security [http://docs.spring.io/spring-security/site/docs/3.2.x/reference/htmlsingle/#csrf|Cross Site Request Forgery] protection.
