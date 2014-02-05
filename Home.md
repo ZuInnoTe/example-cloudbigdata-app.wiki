@@ -1,6 +1,6 @@
 Welcome to the wiki for our exemplary cloud big data application, which you can use as a foundation for any big data project, ranging from smart home, quantified self over master data management to full scale cloud business analytics applications.
 
-More details on the technologies and project goals can be found in the [[Executive Summary]]. The main idea is that you can easily ramp up a full blown big data cloud service using various technologies that helps you grow and scale.
+More details on the technologies and project goals can be found in the [[Executive Summary]]. The main idea is that you can easily bootstrap a full blown big data cloud service using various technologies that helps you grow and scale.
 
 The project will cover the whole lifecycle of a big data cloud application:
 * [[Requirements]]
