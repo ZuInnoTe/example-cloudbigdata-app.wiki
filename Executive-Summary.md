@@ -2,7 +2,7 @@ We will demonstrate in this project an exemplary application which can be deploy
 
 Over different releases, we plan to provide a demonstration involving the following technologies:
 * Software container: Docker
-* Distributed big data infrastructure: Hadoop and Hbase
+* Distributed realtime big data infrastructure: Apache Spark, Hadoop and Hbase
 * State of the art analytics application: R
 * Search: SolrCloud
 * Enterprise application technology: Spring, Java Persistency API, Messaging Bus (RabbitMQ)
