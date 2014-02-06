@@ -10,3 +10,5 @@ When developing such applications you may have the following requirements in min
 * Search
 * Continuous delivery of updates
 * Scalable on modern cloud platforms and inter-cloud deployments
+
+We will see in the [[Design]] how these requirements are addressed. 
