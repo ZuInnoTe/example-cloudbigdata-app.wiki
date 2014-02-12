@@ -8,7 +8,8 @@ Over different releases, we plan to provide a demonstration involving the follow
 * Distributed Application Configuration Management: Apache ZooKeeper
 * Enterprise application technology: Spring, Java Persistency API, Messaging Bus (RabbitMQ)
 * Security: Authentication and Authorization with Spring-Security, OpenID, LDAP user directory with ApacheDS
-* Web technologies: Spring MVC, Thymeleaf, jTable, Websockets, WebRTC
+* Web technologies: Spring MVC, Thymeleaf, jTable, Websockets
+* Web Voice/Video Chat: WebRTC
 * Operations: Load-Balancing with HAProxy for web applications and Pen for LDAP
 * Test: Selenium for web interfaces and Apache JMeter for load and performance tests
 
