@@ -10,7 +10,7 @@ Over different releases, we plan to provide a demonstration involving the follow
 * Security: Authentication and Authorization with Spring-Security, OpenID, LDAP user directory with ApacheDS
 * Web technologies: Spring MVC, Thymeleaf, jTable, Websockets
 * Web Voice/Video Chat: WebRTC
-* Distributed Logging: Combine Hadoop and Solr
+* Distributed Logging: Combine Hadoop/HDFS and Solr
 * Operations: Load-Balancing with HAProxy for web applications, Hadoop Cluster for Big Data and Pen for LDAP
 * Test: Selenium for web interfaces and Apache JMeter for load and performance tests
 
