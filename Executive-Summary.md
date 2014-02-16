@@ -11,7 +11,7 @@ Over different releases, we plan to provide a demonstration involving the follow
 * Web technologies: Spring MVC, Thymeleaf, jTable, Websockets
 * Web Voice/Video Chat: WebRTC
 * Distributed Logging: Combine Hadoop/HDFS and Solr
-* Operations: Load-Balancing with HAProxy for web applications, Hadoop Cluster for Big Data and Pen for LDAP
+* Operations: Load-Balancing with HAProxy for web applications, Hadoop Cluster for Big Data and Pen/Vrrpd for LDAP
 * Test: Selenium for web interfaces and Apache JMeter for load and performance tests
 
 Our demonstration will provide source code and documentation covering the whole application lifecycle:
