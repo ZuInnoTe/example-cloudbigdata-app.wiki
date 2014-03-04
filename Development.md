@@ -25,3 +25,8 @@ Find here some tutorials about extending the application
 * [[Adding a new database object and integrate it into the web application]]
 * [[Adding a new OpenID provider to the application]]
 * [[Using the Configuration Manager]]
+
+#Development Conventions
+* [[Source Code Comments]]
+* [[Class Naming]]
+* [[Logging Format]]
