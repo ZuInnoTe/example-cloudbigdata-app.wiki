@@ -5,7 +5,8 @@ When developing such applications you may have the following requirements in min
 * Video/Voice chat for connecting experts
 * Localization
 * Security (Authentication and Authorization)
-* Stream-processing of a lot of events, especially from the Internet of Things
+* Stream-processing of a lot of events/data, especially from the Internet of Things
+* Statistical analysis/machine learning on Big Data
 * Master data analytics and reporting
 * Search
 * Continuous delivery of updates
