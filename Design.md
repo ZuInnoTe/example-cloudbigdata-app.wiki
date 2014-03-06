@@ -1,4 +1,9 @@
 This page will soon describe the architecture of the example big data cloud application.....
+# Architecture (Overview)
+tbd
+
+# Dynamic View
+tbd
 
 # Scenarios
 The architecture addresses the following non-exhaustive list of scenarios
