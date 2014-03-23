@@ -10,6 +10,9 @@ You can build the application by changing to the directory example-cloudbigdata-
 gradle build
 
 # Run build
+First you need to define the location of the configuration file. We provide an example configuration file with the source code:
+export EXAMPLE_CLOUDBIGDATA_CONF=./doc/examples/config/example-cloudbigdata.conf
+
 You can run the build by using the following command:
 
 java -jar build/libs/example-cloudbigdata-app.jar
