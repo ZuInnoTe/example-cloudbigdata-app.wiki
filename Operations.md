@@ -15,6 +15,8 @@ Our deployment architecture for release 1 will extend the existing architecture 
 In future releases, we will describe how we can add and remove dynamically virtual machine instances to deal with unexpected traffic and save cost.
 
 # Monitoring and Incident Process
+You should always know the state of your environments, i.e. their memory usage, CPU utilization or any other important system metric. Ideally, you can specify rules so that you can be informed automatically about any abnormal behaviour.
+
 tbd
 
 # Tutorials
