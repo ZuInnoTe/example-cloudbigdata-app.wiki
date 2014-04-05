@@ -27,6 +27,7 @@ Find here some tutorials about extending the application
 * [[Authentication and Authorization of users]]
 * [[Adding a new database object and integrate it into the web application]]
 * [[Adding a new OpenID provider to the application]]
+* [[Configure a new data base]] (Examples: HBase, MySQL or Spark)
 * [[Using the Configuration Manager]]
 
 #Development Conventions
