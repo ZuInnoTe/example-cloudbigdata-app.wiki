@@ -10,6 +10,8 @@ Architecture
 Most of the components of the applications are open source software technologies, which are only configured and little needs to be programmed. The currently implemented/configured components are highlighted green in the following architecture picture.
 
 
+[[https://raw.github.com/ZuInnoTe/example-cloudbigdata-app/master/doc/img/architecture/designarchitecture.png]]
+
 Dynamic View
 ============
 Authentication
