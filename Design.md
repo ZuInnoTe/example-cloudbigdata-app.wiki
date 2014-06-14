@@ -14,12 +14,9 @@ Most of the components of the applications are open source software technologies
 
 Dynamic View
 ============
-Authentication
+Authentication & Authorization
 * LDAP
 * OpenID / LDAP
-
-Authorization
-* LDAP
 
 Data
 * Retrieve Customer List
