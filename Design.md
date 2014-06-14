@@ -39,6 +39,7 @@ User Manager
 
 Scenarios
 =========
+The following scenarios should be supported by the application.
 
 Authentication
 * User can authenticate with a username and password stored on the LDAP server
