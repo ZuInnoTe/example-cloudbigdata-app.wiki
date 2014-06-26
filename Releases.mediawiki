@@ -16,17 +16,17 @@ Currently we are trying to bootstrap all activities for this project. This means
 ** Deployment: Initial build scripts
 ** Continuous Integration: -
 ** Continuous Delivery: -
-** Operations: Initial load-balancing, LDAP- Server (Apache DS)
-* Release 2 (tbd)
+** Operations: Initial load-balancing, LDAP- Server (Apache DS) - Links
+* Release 2 (Q2/Q3)
 ** Design: Architecture Release 2
 ** Development: Continue Implementation
 *** Technologies
 **** Execute Apache Hadoop Job in Background
 **** Integrate Search: Apache Solr
-*** Test:?
+*** Test: Basic Cucumber Acceptance test
 *** Deployment: Continue build scripts
-*** Continuous Integration: ?
-*** Continuous Delivery: ?
+*** Continuous Integration: Integrate travis
+*** Continuous Delivery: Use Docker Container
 *** Operations:?
 * Release 3 (tbd)
 ** Design: Architecture Release 3
