@@ -15,7 +15,7 @@ export EXAMPLE_CLOUDBIGDATA_CONF=./doc/examples/config/example-cloudbigdata.conf
 
 You can run the build by using the following command:
 
-java -jar build/libs/example-cloudbigdata-app.jar
+java -jar build/libs/example-cloudbigdata-app-webinterface-0.2.0.jar
 
 You can then open your browser with the following address: http://localhost:8080/cloudbigdata
 You will see some login instructions.
