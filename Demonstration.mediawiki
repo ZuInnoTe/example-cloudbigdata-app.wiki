@@ -1,4 +1,4 @@
 We present here a demonstration of the application [[releases|release]] 0. The following demonstrations are available:
 * [[Basic functionality]]
-* WebRTC
+* [[WebRTC]]
 
