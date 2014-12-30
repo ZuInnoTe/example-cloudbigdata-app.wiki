@@ -1,6 +1,6 @@
 Currently we are trying to bootstrap all activities for this project. This means we are in release 0. Releases will be planned in an iterative manner.
 
-* Release 1 (Q1/2014)
+* Release 1 (Q1/2015)
 ** Design: Initial Architecture
 ** Development: Initial Implementation
 *** Demonstrated Technologies
@@ -9,6 +9,7 @@ Currently we are trying to bootstrap all activities for this project. This means
 **** GUI: Spring Web MVC with Websockets
 ***** Java-Skript Frameworks: stomp.js, sock.js, jquery, jqueryui, jtable
 **** Messaging: Spring-Messaging, Stomp
+**** WebRTC for real-time voice/video communication
 **** Persistence: JPA (Spring-JPA), any JDBC-compatible database (e.g. in-memory, MySQL or Apache HBase)
 ** Test: Spring-Boot
 *** GUI-Tests: Basic Tests with Selenium
@@ -17,7 +18,7 @@ Currently we are trying to bootstrap all activities for this project. This means
 ** Continuous Integration: -
 ** Continuous Delivery: -
 ** Operations: Initial load-balancing, LDAP- Server (Apache DS) - Links
-* Release 2 (Q2/Q3)
+* Release 2 (Q2 2015)
 ** Design: Architecture Release 2
 ** Development: Continue Implementation
 *** Technologies
@@ -33,7 +34,6 @@ Currently we are trying to bootstrap all activities for this project. This means
 ** Development: Continue Implementation
 *** Technologies
 **** R Analytics on Hadoop: Demonstrate Preference-Learning
-**** WebRTC for real-time voice/video communication
 *** Test:?
 *** Deployment: Continue build scripts
 *** Continuous Integration: ?
